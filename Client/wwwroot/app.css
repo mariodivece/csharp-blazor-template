@@ -1,0 +1,53 @@
+/* Custom styles for your landing page */
+
+/* Error boundary styling */
+.blazor-error-boundary {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    padding: 1rem 1rem 1rem 3.7rem;
+    color: white;
+    border-radius: 0.5rem;
+    margin: 1rem;
+    position: relative;
+}
+
+.blazor-error-boundary::before {
+    content: "⚠";
+    position: absolute;
+    left: 1rem;
+    font-size: 1.5rem;
+    color: #fbbf24;
+}
+
+.blazor-error-boundary::after {
+    content: "An error has occurred. Please refresh the page.";
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Smooth scrolling for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus visible for better accessibility */
+*:focus-visible {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}

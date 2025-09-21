@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "CsharpBlazorTemplate.Client": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:53746;http://localhost:53747"
+    }
+  }
+}
